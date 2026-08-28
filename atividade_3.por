@@ -15,6 +15,17 @@ programa {
 
      se (numero != 99)
      {
+     se (numero % 2 == 0 e numero > 20)
+       {
+         soma = soma + numero
+       }
+    }
+  }
+
+
+  escreva("\n A soma dos números pares maiores que 20 é: ", soma)
+
+
 
   }
 }
